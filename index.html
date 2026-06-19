@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BIAIS | 시각·제품·브랜드·서비스경험 디자인 스튜디오</title>
+  <meta name="description" content="BIAIS는 시각디자인, 제품디자인, 브랜드디자인, 서비스경험디자인을 문제 정의에서 최종 구현까지 설계하는 프로세스 기반 포트폴리오 아카이브 디자인 스튜디오입니다.">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://biais.co.kr/">
+  <meta property="og:title" content="BIAIS | 프로세스 기반 디자인 스튜디오">
+  <meta property="og:description" content="문제 정의에서 최종 구현까지, BIAIS 디자인 스튜디오의 축적된 프로세스 아카이브를 소개합니다.">
+  <meta property="og:image" content="https://biais.co.kr/assets/og-image.jpg"> <!-- Note: Will use default metadata -->
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="#" class="logo" id="header-logo">BIAIS</a>
+      <nav class="nav-menu" id="nav-menu-bar">
+        <ul>
+          <li><a href="#process" id="nav-link-process">Process</a></li>
+          <li><a href="portfolio.html" id="nav-link-portfolio">Portfolio</a></li>
+          <li><a href="#contact" id="nav-link-contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-toggle" id="mobile-toggle-btn" aria-label="메뉴 열기">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-content">
+        <span class="hero-tagline">Structured Process Archive</span>
+        <h1 class="hero-title">
+          시각, 제품, 브랜드, 서비스 경험을<br>
+          <span>문제 정의에서 최종 구현까지</span> 설계하는<br>
+          디자인 스튜디오
+        </h1>
+        <p class="hero-desc">
+          우리는 감각만으로 디자인하지 않고, 의뢰를 이해하고, 문제를 다시 정의하고, 근거 있는 방향을 세운 뒤, 여러 가능성을 탐색해 실행 가능한 결과물로 구체화합니다. 지난 9년간 축적된 정제된 프로세스 아카이브를 경험해 보세요.
+        </p>
+        <div class="hero-actions">
+          <a href="portfolio.html" class="btn btn-primary" id="hero-btn-portfolio">포트폴리오 탐색</a>
+          <a href="#process" class="btn btn-secondary" id="hero-btn-process">디자인 프로세스</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section" id="process">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Methodology</span>
+          <h2 class="section-title">디자인 프로세스</h2>
+          <p class="section-desc">
+            디자인은 레퍼런스를 찾고 결과물을 만드는 단순한 순서가 아니라, 의뢰를 해석하고, 문제를 다시 정의하고, 여러 가능성을 탐색한 뒤, 실행 가능한 최종안으로 좁혀가는 과정입니다.
+          </p>
+        </div>
+
+        <!-- Double Diamond Visual representation -->
+        <div class="double-diamond-container">
+          <div class="diamond-timeline">
+            <!-- Briefing Step -->
+            <div class="timeline-step active" data-step="0" id="step-node-0">
+              <div class="node-circle"></div>
+              <span class="step-eng">0. Briefing</span>
+              <span class="step-kor">의뢰 이해</span>
+            </div>
+            
+            <div class="diamond-bridge"></div>
+
+            <!-- Discover Step -->
+            <div class="timeline-step" data-step="1" id="step-node-1">
+              <div class="node-circle"></div>
+              <span class="step-eng">1. Discover</span>
+              <span class="step-kor">탐색</span>
+            </div>
+
+            <div class="diamond-shape expand" id="diamond-left">
+              <div class="diamond-outline"></div>
+              <div class="diamond-label">Diverge / 발산</div>
+            </div>
+
+            <!-- Define Step -->
+            <div class="timeline-step" data-step="2" id="step-node-2">
+              <div class="node-circle"></div>
+              <span class="step-eng">2. Define</span>
+              <span class="step-kor">정의</span>
+            </div>
+
+            <div class="diamond-shape contract" id="diamond-right">
+              <div class="diamond-outline"></div>
+              <div class="diamond-label">Converge / 수렴</div>
+            </div>
+
+            <!-- Develop Step -->
+            <div class="timeline-step" data-step="3" id="step-node-3">
+              <div class="node-circle"></div>
+              <span class="step-eng">3. Develop</span>
+              <span class="step-kor">발전</span>
+            </div>
+
+            <div class="diamond-shape expand" id="diamond-left-2">
+              <div class="diamond-outline"></div>
+              <div class="diamond-label">Diverge / 발산</div>
+            </div>
+
+            <!-- Deliver Step -->
+            <div class="timeline-step" data-step="4" id="step-node-4">
+              <div class="node-circle"></div>
+              <span class="step-eng">4. Deliver</span>
+              <span class="step-kor">전달</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step Detail Box -->
+        <div class="process-detail-card" id="process-detail-display">
+          <div class="detail-card-header">
+            <h3 class="detail-step-title" id="detail-step-title">Briefing / 의뢰 이해</h3>
+            <div class="detail-badge" id="detail-badge-id">Phase 0</div>
+          </div>
+          <div class="detail-card-body">
+            <div class="detail-col">
+              <h4>핵심 질문</h4>
+              <p class="detail-question" id="detail-question-text">무엇을 의뢰받았는가?</p>
+            </div>
+            <div class="detail-col">
+              <h4>주요 활동</h4>
+              <ul class="detail-activities" id="detail-activities-list">
+                <li>클라이언트 인터뷰</li>
+                <li>요구사항 및 비즈니스 목적 확인</li>
+                <li>프로젝트의 목표, 예산, 일정, 기술적 제약조건 파악</li>
+              </ul>
+            </div>
+            <div class="detail-col">
+              <h4>대표 산출물</h4>
+              <ul class="detail-outputs" id="detail-outputs-list">
+                <li>Initial Brief (초기 의뢰서)</li>
+                <li>Project Brief (프로젝트 범위 정의서)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section is moved to portfolio.html -->
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+      <div class="section-container">
+        <div class="contact-wrapper">
+          <div class="contact-info">
+            <span class="section-tag">Get in Touch</span>
+            <h2 class="contact-title">새로운 비즈니스<br>디자인을 시작해 보세요</h2>
+            <p class="contact-desc">
+              BIAIS는 고객의 문제를 본질적으로 탐색하고, 구체적인 해결책을 제안합니다. 프로젝트 의뢰, 협업 또는 기타 문의가 있으시면 편하게 연락해 주세요.
+            </p>
+            <div class="info-blocks">
+              <div class="info-item">
+                <h5>Email</h5>
+                <p><a href="mailto:hello@biais.co.kr">hello@biais.co.kr</a></p>
+              </div>
+              <div class="info-item">
+                <h5>Phone</h5>
+                <p><a href="tel:+82-2-555-1234">02-555-1234</a></p>
+              </div>
+              <div class="info-item">
+                <h5>Studio</h5>
+                <p>서울특별시 강남구 테헤란로 501, 7층 (Nexus 빌딩)</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form-container">
+            <form class="contact-form" id="contact-project-form" onsubmit="event.preventDefault(); alert('전송되었습니다. 빠른 시일 내에 연락드리겠습니다.');">
+              <div class="form-group">
+                <label for="contact-name">성함 / 기업명 *</label>
+                <input type="text" id="contact-name" required placeholder="성함 또는 기업명을 입력해 주세요.">
+              </div>
+              <div class="form-group">
+                <label for="contact-email">이메일 주소 *</label>
+                <input type="email" id="contact-email" required placeholder="답변을 받으실 이메일 주소를 입력해 주세요.">
+              </div>
+              <div class="form-group">
+                <label for="contact-category">관심 분야</label>
+                <select id="contact-category">
+                  <option value="brand">브랜드디자인</option>
+                  <option value="product">제품디자인</option>
+                  <option value="visual">시각디자인</option>
+                  <option value="service">서비스경험디자인</option>
+                  <option value="other">기타</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="contact-message">프로젝트 내용 *</label>
+                <textarea id="contact-message" required rows="5" placeholder="프로젝트 목표, 일정, 대략적인 제약사항 등을 작성해 주시면 큰 도움이 됩니다."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block" id="contact-submit-btn">의뢰 메시지 보내기</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <span class="footer-logo">BIAIS</span>
+        <p class="footer-copy">&copy; 2026 BIAIS Studio. All Rights Reserved.</p>
+      </div>
+      <div class="footer-right">
+        <p class="business-info">
+          상호: 비에스 스튜디오 | 대표자: 홍길동 | 사업자등록번호: 120-00-00000<br>
+          주소: 서울특별시 강남구 테헤란로 501 | 통신판매업신고: 제2026-서울강남-0000호
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal is moved to portfolio.html -->
+
+  <!-- JavaScript Modules -->
+  <script src="js/projects-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
