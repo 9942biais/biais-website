@@ -14,8 +14,16 @@
 
 - `homepage_implementation_brief.md`
 - `design_process_context.md`
+- `agents/portfolio-automation/case-study-schema.md`
+- `agents/portfolio-automation/human-input-process.md`
 - 실제 포트폴리오 자료
 - 프로젝트 이미지, 스케치, 렌더링, 목업, 최종 결과물
+
+## 자동화 기준
+
+최종 결과물을 기반으로 포트폴리오 케이스 스터디를 자동 생성할 때는 `agents/portfolio-automation/` 폴더의 기준 문서를 우선 참조한다.
+
+사람이 입력한 실제 작업 맥락은 최우선 근거로 사용하고, 비어 있는 항목만 최종 결과물 분석을 통해 보완한다.
 
 ## 주요 책임
 
