@@ -23,6 +23,18 @@
 - `06_page_data_integrator.md`: 페이지 데이터 반영 에이전트
 - `07_quality_review.md`: 최종 검수 에이전트
 
+## 운영 폴더
+
+실제 프로젝트 자료는 이 폴더가 아니라 프로젝트 루트의 `upload-portfolio/` 아래에 둔다.
+
+- `upload-portfolio/inbox/`: 새 프로젝트 자료 입력
+- `upload-portfolio/templates/project-intake.md`: 사람이 작성할 입력 양식
+- `upload-portfolio/generated/`: 생성 이미지와 중간 산출물
+- `upload-portfolio/published/`: 반영 완료 기록
+- `assets/portfolio/`: 홈페이지가 참조할 공개용 이미지
+
+Codex 또는 CLI에서 사용자가 "포트폴리오 사이트에 반영할 작업을 시작하자"라고 말하면, 에이전트는 루트의 `PORTFOLIO_UPLOAD.md`를 먼저 읽고 이 폴더의 기준 문서를 이어서 읽는다.
+
 ## 기본 실행 순서
 
 1. 스키마 기준 확인

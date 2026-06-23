@@ -14,6 +14,14 @@
 6. 페이지 데이터 반영
 7. 품질 검수
 
+## 시작 조건
+
+사용자가 Codex 또는 CLI에서 "포트폴리오 사이트에 반영할 작업을 시작하자"라고 말하면, 에이전트는 루트의 `PORTFOLIO_UPLOAD.md`를 먼저 읽는다.
+
+그다음 `upload-portfolio/inbox/`를 확인해 새 프로젝트 자료가 있는지 찾고, 여러 프로젝트가 있으면 사용자에게 처리 순서를 확인한다.
+
+실제 홈페이지가 참조할 공개용 이미지는 `assets/portfolio/{project-id}/`에 정리한다.
+
 ## 1. 템플릿 및 스키마 확인
 
 담당 문서: `01_template_schema_guard.md`

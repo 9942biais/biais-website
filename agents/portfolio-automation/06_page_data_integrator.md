@@ -21,6 +21,8 @@
 - 기존 프로젝트 데이터
 - 반영 대상 프로젝트 ID
 
+원본 자료는 `upload-portfolio/inbox/{project-id}/`에서 확인하고, 홈페이지가 참조할 공개용 이미지는 `assets/portfolio/{project-id}/`에 정리한다.
+
 ## 반영 대상
 
 기본 반영 대상은 `js/projects-data.js`다.
